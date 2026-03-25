@@ -1,0 +1,29 @@
+name: Activity Logger
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  log-activity:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install jq
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y jq
+
+      - name: Build activity record and append to log
+        id: log-activity  
+        run: |
+          echo "Workflow is working"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: test
+          path: .
