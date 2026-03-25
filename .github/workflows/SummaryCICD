@@ -1,0 +1,5 @@
+CI/CD (Continuous Integration and Continuous Delivery/Deployment) is a development practice that automates the process of building, testing, and delivering software.
+ In Continuous Integration, developers frequently push their code to a shared repository, where automated tools build the application and run tests to detect errors early. 
+ Continuous Delivery ensures that the code is always in a deployable state, while Continuous Deployment goes a step further by automatically releasing updates to production without manual intervention. 
+ GitHub Actions is a built-in automation tool in GitHub that helps implement CI/CD by allowing you to define workflows using YAML files. 
+ These workflows run automatically on events like code pushes or pull requests, executing tasks such as installing dependencies, running tests, and deploying applications, making the development process faster, more reliable, and less manual.
